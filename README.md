@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="app-argue — Practise being pushed back on — a counterparty with a hidden goal and a script, plus the strongest honest case against your own position." width="100%">
+  <img src="assets/readme/card.svg" alt="app-argue — Forge app — offline, single-file, no account, no telemetry." width="100%">
 </p>
 <!-- visual:end -->
 
