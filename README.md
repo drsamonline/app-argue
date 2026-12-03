@@ -1,5 +1,11 @@
 # Argue
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-argue — Practise being pushed back on — a counterparty with a hidden goal and a script, plus the strongest honest case against your own position." width="100%">
+</p>
+<!-- visual:end -->
+
 Practise being pushed back on. One half is a **counterparty with a hidden goal** and a script; the
 other is the **strongest honest case against your own position**, with a record of how your
 confidence moved.
